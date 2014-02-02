@@ -9,5 +9,5 @@ Probably the best way to understand what this is all about is to read my papers 
 3. [Lloyd's Algorithm HLS](Lloyd's Algorithm HLS)
 4. [Lloyd's Algorithm RTL](Lloyd's Algorithm RTL)
 
-(c) Felix Winterstein, Imperial College London
+(c) Felix Winterstein, Imperial College London.
 The source code is distributed under a 3-clause BSD license (see LICENSE.txt).
