@@ -23,3 +23,5 @@ Before running the simulation, modify line 27 and 28 of 'testbench.vhd' accordin
 The file name indicates the clustering parameters N (data point set), K (clusters), D (dimensionality), and s (standard deviation sigma). 
 Please refer to the paper above for information about the meaning of these parameters. The constants 'MY_N' (line 24) and 'MY_K' (line 25) must be adapted according to the input files.
 Run the *.do-file 'simulation/rerun.do' to set up the basic parameters and waveforms for a Modelsim simulation.
+
+[![Analytics](https://ga-beacon.appspot.com/UA-62121621-1/FelixWinterstein/Vivado-KMeans/wiki/Lloyd's-Algorithm-RTL/readme?pixel)](https://github.com/igrigorik/ga-beacon)
