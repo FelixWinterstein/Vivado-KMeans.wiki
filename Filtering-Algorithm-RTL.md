@@ -25,3 +25,4 @@ Please refer to the paper above for information about the meaning of these param
 Run the *.do-file 'simulation/rerun.do' to set up the basic parameters and waveforms for a Modelsim simulation.
 Currently, the testbench (unlike the synthesis files) can only handle a parallelism degree of PARALLEL_UNITS=1 (in 'source/vhdl/filtering_algorithm_pkg.vhd').
 
+[![Analytics](https://ga-beacon.appspot.com/UA-62121621-1/FelixWinterstein/Vivado-KMeans/wiki/Filtering-Algorithm-RTL/readme?pixel)](https://github.com/igrigorik/ga-beacon)
